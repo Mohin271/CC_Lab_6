@@ -30,7 +30,7 @@ pipeline {
                 
                 // [cite: 80] Copy your custom configuration into the Nginx container
                 // Note: Ensure the path 'CC_Lab-6/nginx/default.conf' matches your repo structure
-                sh 'docker cp CC_Lab-6/nginx/default.conf nginx-lb:/etc/nginx/conf.d/default.conf'
+                sh 'docker cp nginx/default.conf nginx-lb:/etc/nginx/conf.d/default.conf'
                 
                 // Reload Nginx to apply the new load balancing configuration
                 sh 'docker exec nginx-lb nginx -s reload'
